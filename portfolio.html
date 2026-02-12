@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品案例 | Mia 设计师</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MIA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">作品案例</a></li>
+                <li><a href="contact.html">联系咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">作品案例</h1>
+                <p class="hero-subtitle">探索我的设计作品</p>
+                <a href="contact.html" class="cta-button">立即咨询</a>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="portfolio">
+            <h2 class="section-title">精选作品</h2>
+            
+            <!-- Filter Buttons -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="residential">住宅设计</button>
+                <button class="filter-btn" data-filter="commercial">商业空间</button>
+                <button class="filter-btn" data-filter="vintage">复古风格</button>
+                <button class="filter-btn" data-filter="modern">现代风格</button>
+                <button class="filter-btn" data-filter="minimalist">极简风格</button>
+            </div>
+            
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid" style="display: grid !important; opacity: 1 !important; visibility: visible !important; height: auto !important;">
+                <!-- 中古老钱风格 -->
+                <div class="portfolio-item" data-category="vintage" data-style="中古老钱" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/中古老钱/image_15590_1770210355117.png" alt="中古老钱风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>中古老钱风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="中古老钱" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/中古老钱/image_15591_1770210354602.png" alt="中古老钱风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>中古老钱风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="中古老钱" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/中古老钱/image_15592_1770209716816.png" alt="中古老钱风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>中古老钱风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                
+                <!-- 包豪斯风格 -->
+                <div class="portfolio-item" data-category="modern" data-style="包豪斯" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/包豪斯/1.png" alt="包豪斯风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>包豪斯风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modern" data-style="包豪斯" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/包豪斯/主卧 (2).png" alt="包豪斯风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>包豪斯风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modern" data-style="包豪斯" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/包豪斯/3.png" alt="包豪斯风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>包豪斯风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                
+                <!-- 复古混搭风格 -->
+                <div class="portfolio-item" data-category="vintage" data-style="复古混搭" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/复古混搭/案例1/西派少城-未命名 13-20250702-193156.jpg" alt="复古混搭风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>复古混搭风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="复古混搭" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/复古混搭/案例2/1.png" alt="复古混搭风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>复古混搭风格</h3>
+                        <p>住宅设计 | 北京</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="复古混搭" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/复古混搭/案例3/4D4A5039.png" alt="复古混搭风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>复古混搭风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                
+                <!-- 奶油复古风格 -->
+                <div class="portfolio-item" data-category="vintage" data-style="奶油复古" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/奶油复古/1.png" alt="奶油复古风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>奶油复古风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="奶油复古" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/奶油复古/2.png" alt="奶油复古风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>奶油复古风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="vintage" data-style="奶油复古" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/奶油复古/5.png" alt="奶油复古风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>奶油复古风格</h3>
+                        <p>住宅设计 | 成都</p>
+                    </div>
+                </div>
+                
+                <!-- 现代风格 -->
+                <div class="portfolio-item" data-category="modern" data-style="现代" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/现代/7.jpg" alt="现代风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>现代风格</h3>
+                        <p>住宅设计 | 深圳</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modern" data-style="现代" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/现代/9.jpg" alt="现代风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>现代风格</h3>
+                        <p>住宅设计 | 深圳</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="modern" data-style="现代" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/现代/13.jpg" alt="现代风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>现代风格</h3>
+                        <p>住宅设计 | 深圳</p>
+                    </div>
+                </div>
+                
+                <!-- 黑白极简风格 -->
+                <div class="portfolio-item" data-category="minimalist" data-style="黑白极简" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/黑白极简/1.png" alt="黑白极简风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>黑白极简风格</h3>
+                        <p>住宅设计 | 上海</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="minimalist" data-style="黑白极简" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/黑白极简/2.png" alt="黑白极简风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>黑白极简风格</h3>
+                        <p>住宅设计 | 上海</p>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="minimalist" data-style="黑白极简" style="display: block !important; opacity: 1 !important; visibility: visible !important;">
+                    <img src="实景作品案例/黑白极简/7.png" alt="黑白极简风格设计" style="display: block !important;">
+                    <div class="overlay">
+                        <h3>黑白极简风格</h3>
+                        <p>住宅设计 | 上海</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Style Gallery Modal -->
+        <div class="style-gallery-modal" id="styleGalleryModal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title"></h3>
+                    <button class="close-btn" onclick="closeStyleGallery()">×</button>
+                </div>
+                <div class="modal-body">
+                    <div class="style-images-grid"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>喜欢我的作品？</h2>
+                <p>让我们一起打造属于您的独特空间</p>
+                <a href="contact.html" class="cta-button">联系我</a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- QR Code Modal -->
+    <div class="qr-modal" id="qrModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title"></h3>
+                <button class="close-btn" onclick="closeQRCode()">×</button>
+            </div>
+            <div class="modal-body">
+                <img id="qrCodeImage" src="" alt="QR Code">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>联系我</h2>
+            <p class="email">13648096016@163.com</p>
+            <div class="social-links">
+                <a href="#" onclick="showQRCode('微信')">微信</a>
+                <a href="#" onclick="showQRCode('小红书')">小红书</a>
+                <a href="#">抖音</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 过滤器功能
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+        
+        // 过滤器按钮点击事件
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                // 移除所有按钮的active类
+                filterBtns.forEach(b => b.classList.remove('active'));
+                // 添加当前按钮的active类
+                this.classList.add('active');
+                
+                // 获取过滤器值
+                const filterValue = this.getAttribute('data-filter');
+                
+                // 筛选作品
+                portfolioItems.forEach(item => {
+                    if (filterValue === 'all' || item.getAttribute('data-category') === filterValue) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+        
+        // 解析URL查询参数并自动筛选风格
+        function parseUrlParams() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const style = urlParams.get('style');
+            
+            if (style) {
+                // 筛选对应风格的作品
+                portfolioItems.forEach(item => {
+                    if (item.getAttribute('data-style') === style) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+                
+                // 更新过滤器按钮状态
+                filterBtns.forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                // 找到对应的过滤器按钮并激活
+                const styleToCategory = {
+                    '奶油复古': 'vintage',
+                    '中古老钱': 'vintage',
+                    '现代': 'modern',
+                    '包豪斯': 'modern',
+                    '复古混搭': 'vintage',
+                    '黑白极简': 'minimalist'
+                };
+                const category = styleToCategory[style];
+                if (category) {
+                    const categoryBtn = document.querySelector(`.filter-btn[data-filter="${category}"]`);
+                    if (categoryBtn) {
+                        categoryBtn.classList.add('active');
+                    }
+                }
+            }
+        }
+        
+        // 页面加载时解析URL参数
+        window.addEventListener('load', parseUrlParams);
+        
+        // 风格图片数据
+        const styleImages = {
+            "中古老钱": [
+                "实景作品案例/中古老钱/image_15590_1770210355117.png",
+                "实景作品案例/中古老钱/image_15591_1770210354602.png",
+                "实景作品案例/中古老钱/image_15592_1770209716816.png",
+                "实景作品案例/中古老钱/image_15593_1770209715993.png",
+                "实景作品案例/中古老钱/image_15594_1770209715391.png",
+                "实景作品案例/中古老钱/image_15595_1770209714775.png",
+                "实景作品案例/中古老钱/image_15596_1770209713946.png",
+                "实景作品案例/中古老钱/image_15597_1770209713334.png",
+                "实景作品案例/中古老钱/image_15598_1770209712658.png",
+                "实景作品案例/中古老钱/image_15599_1770209711969.png",
+                "实景作品案例/中古老钱/image_15623_1770210234326.png",
+                "实景作品案例/中古老钱/image_15624_1770210233659.png"
+            ],
+            "包豪斯": [
+                "实景作品案例/包豪斯/1.png",
+                "实景作品案例/包豪斯/2.png",
+                "实景作品案例/包豪斯/3.png",
+                "实景作品案例/包豪斯/4.png",
+                "实景作品案例/包豪斯/5.png",
+                "实景作品案例/包豪斯/6.png",
+                "实景作品案例/包豪斯/主卧 (2).png",
+                "实景作品案例/包豪斯/客餐厅 (12).png",
+                "实景作品案例/包豪斯/客餐厅 (14).png",
+                "实景作品案例/包豪斯/客餐厅 (15).png",
+                "实景作品案例/包豪斯/客餐厅 (5).png"
+            ],
+            "复古混搭": [
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 13-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 14-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 25-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 26-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 3-20250702-200136.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 41-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 42-20250702-193155.jpg",
+                "实景作品案例/复古混搭/案例1/西派少城-未命名 44-20250702-193156.jpg",
+                "实景作品案例/复古混搭/案例2/1.png",
+                "实景作品案例/复古混搭/案例2/2.png",
+                "实景作品案例/复古混搭/案例2/3.png",
+                "实景作品案例/复古混搭/案例2/4.png",
+                "实景作品案例/复古混搭/案例2/5.png",
+                "实景作品案例/复古混搭/案例2/6.png",
+                "实景作品案例/复古混搭/案例2/7.png",
+                "实景作品案例/复古混搭/案例2/8.png",
+                "实景作品案例/复古混搭/案例2/9.png",
+                "实景作品案例/复古混搭/案例2/10.png",
+                "实景作品案例/复古混搭/案例2/11.png",
+                "实景作品案例/复古混搭/案例2/12.png",
+                "实景作品案例/复古混搭/案例2/13.png",
+                "实景作品案例/复古混搭/案例3/4D4A5039.png",
+                "实景作品案例/复古混搭/案例3/4D4A5051.png",
+                "实景作品案例/复古混搭/案例3/4D4A5085.png",
+                "实景作品案例/复古混搭/案例3/4D4A5090.png",
+                "实景作品案例/复古混搭/案例3/4D4A5092.png",
+                "实景作品案例/复古混搭/案例3/4D4A5108.png",
+                "实景作品案例/复古混搭/案例3/4D4A5112.png",
+                "实景作品案例/复古混搭/案例3/4D4A5116.png"
+            ],
+            "奶油复古": [
+                "实景作品案例/奶油复古/1.png",
+                "实景作品案例/奶油复古/2.png",
+                "实景作品案例/奶油复古/5.png",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 0-20260204-023929.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 12-20260204-023927.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 14-20260204-023929.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 16-20260204-023928.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 17-20260204-023929.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 3-20260204-023927.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 4-20260204-023929.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 6-20260204-023929.jpg",
+                "实景作品案例/奶油复古/麓湾锦上映 - 副本 - 副本-未命名 8-20260204-023929.jpg"
+            ],
+            "现代": [
+                "实景作品案例/现代/7.jpg",
+                "实景作品案例/现代/9.jpg",
+                "实景作品案例/现代/13.jpg",
+                "实景作品案例/现代/14.jpg",
+                "实景作品案例/现代/15.jpg"
+            ],
+            "黑白极简": [
+                "实景作品案例/黑白极简/1.png",
+                "实景作品案例/黑白极简/2.png",
+                "实景作品案例/黑白极简/7.png",
+                "实景作品案例/黑白极简/8.png",
+                "实景作品案例/黑白极简/资源 1.png",
+                "实景作品案例/黑白极简/资源 3.png",
+                "实景作品案例/黑白极简/资源 4.png",
+                "实景作品案例/黑白极简/资源 5.png",
+                "实景作品案例/黑白极简/资源 6.png",
+                "实景作品案例/黑白极简/资源 7.png"
+            ]
+        };
+        
+        // 打开风格画廊
+        function openStyleGallery(style) {
+            const modal = document.getElementById('styleGalleryModal');
+            const modalTitle = document.querySelector('.modal-title');
+            const styleImagesGrid = document.querySelector('.style-images-grid');
+            
+            // 设置模态框标题
+            modalTitle.textContent = style + '风格';
+            
+            // 清空风格图片网格
+            styleImagesGrid.innerHTML = '';
+            
+            // 添加风格图片
+            const images = styleImages[style];
+            images.forEach(image => {
+                const imageItem = document.createElement('div');
+                imageItem.className = 'style-image-item';
+                imageItem.innerHTML = `<img src="${image}" alt="${style}风格设计">`;
+                styleImagesGrid.appendChild(imageItem);
+            });
+            
+            // 显示模态框
+            modal.classList.add('active');
+            
+            // 禁止背景滚动
+            document.body.style.overflow = 'hidden';
+        }
+        
+        // 关闭风格画廊
+        function closeStyleGallery() {
+            const modal = document.getElementById('styleGalleryModal');
+            
+            // 隐藏模态框
+            modal.classList.remove('active');
+            
+            // 恢复背景滚动
+            document.body.style.overflow = 'auto';
+        }
+        
+        // 为作品项添加点击事件
+        portfolioItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const style = this.getAttribute('data-style');
+                openStyleGallery(style);
+            });
+        });
+        
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('styleGalleryModal');
+            if (event.target == modal) {
+                closeStyleGallery();
+            }
+        };
+    </script>
+    
+    <script>
+        // 显示二维码
+        function showQRCode(platform) {
+            const modal = document.getElementById('qrModal');
+            const modalTitle = document.querySelector('.modal-title');
+            const qrCodeImage = document.getElementById('qrCodeImage');
+            
+            if (platform === '微信') {
+                modalTitle.textContent = '微信二维码';
+                qrCodeImage.src = '自我介绍/微信.jpg';
+            } else if (platform === '小红书') {
+                modalTitle.textContent = '小红书二维码';
+                qrCodeImage.src = '自我介绍/小红书.JPG';
+            }
+            
+            modal.style.display = 'flex';
+        }
+        
+        // 关闭二维码
+        function closeQRCode() {
+            document.getElementById('qrModal').style.display = 'none';
+        }
+        
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('qrModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

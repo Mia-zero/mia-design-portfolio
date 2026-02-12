@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 | Mia 设计师</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MIA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">作品案例</a></li>
+                <li><a href="contact.html">联系咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-avatar">
+                    <img src="自我介绍/头像/IMG_7550.JPG" alt="Mia 设计师">
+                </div>
+                <h1 class="hero-title">Mia</h1>
+                <p class="hero-subtitle">资深室内设计师</p>
+                <p class="hero-description highlight">深耕室内设计领域9年，擅长以多元风格诠释空间温度与居住质感</p>
+                <p class="hero-description">艺术是赋予灵魂自由，设计是赋予灵魂归宿——不堆砌风格符号，而是将居住者的喜好与生活习惯，融入每一处细节设计，让空间既有审美高度，又有烟火温度，实现美学与实用的双向奔赴</p>
+                <a href="contact.html" class="cta-button">立即咨询</a>
+            </div>
+        </section>
+
+        <!-- Specialization Section -->
+        <section class="experience">
+            <h2 class="section-title">擅长风格</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-style="奶油复古">
+                    <div class="timeline-dot"></div>
+                    <h3>法式风格</h3>
+                    <p>浪漫肌理与实用主义融合，藏着不刻意的精致</p>
+                </div>
+                <div class="timeline-item" data-style="中古老钱">
+                    <div class="timeline-dot"></div>
+                    <h3>复古风格</h3>
+                    <p>萃取经典元素，让老时光质感适配当代生活</p>
+                </div>
+                <div class="timeline-item" data-style="现代">
+                    <div class="timeline-dot"></div>
+                    <h3>意式风格</h3>
+                    <p>简约线条+高级质感，彰显空间仪式感</p>
+                </div>
+                <div class="timeline-item" data-style="包豪斯">
+                    <div class="timeline-dot"></div>
+                    <h3>包豪斯风格</h3>
+                    <p>功能为先，用极简设计承载纯粹生活</p>
+                </div>
+                <div class="timeline-item" data-style="复古混搭">
+                    <div class="timeline-dot"></div>
+                    <h3>混搭风格</h3>
+                    <p>打破风格边界，让空间兼具个性与协调性</p>
+                </div>
+            </div>
+        </section>
+        
+        <script>
+            // 为风格项添加点击事件
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            
+            timelineItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    const style = this.getAttribute('data-style');
+                    // 跳转到作品案例页面，并在URL中添加查询参数
+                    window.location.href = `portfolio.html?style=${style}`;
+                });
+            });
+        </script>
+
+        <!-- Projects Section -->
+        <section class="experience">
+            <h2 class="section-title">案例楼盘</h2>
+            <div class="specialization-content">
+                <div class="specialization-item">
+                    <p>聚焦高端住宅与改善户型，落地案例涵盖建发央玺（意式轻奢）、金茂府（复古混搭）、万科公园5号、招商天府玺、西派少城、绿城诚园、人居麓湖林语等知名楼盘，擅长高端住宅的风格落地与细节把控。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills">
+            <h2 class="section-title">专业技能</h2>
+            <div class="marquee-container">
+                <div class="marquee">
+                    <div class="marquee-item">AutoCAD</div>
+                    <div class="marquee-item">3ds Max</div>
+                    <div class="marquee-item">SketchUp</div>
+                    <div class="marquee-item">Photoshop</div>
+                    <div class="marquee-item">Illustrator</div>
+                    <div class="marquee-item">Lumion</div>
+                    <div class="marquee-item">Enscape</div>
+                    <div class="marquee-item">Revit</div>
+                    <div class="marquee-item">住宅设计</div>
+                    <div class="marquee-item">商业空间</div>
+                    <div class="marquee-item">软装设计</div>
+                    <div class="marquee-item">全案设计</div>
+                    <div class="marquee-item">AutoCAD</div>
+                    <div class="marquee-item">3ds Max</div>
+                    <div class="marquee-item">SketchUp</div>
+                    <div class="marquee-item">Photoshop</div>
+                    <div class="marquee-item">Illustrator</div>
+                    <div class="marquee-item">Lumion</div>
+                    <div class="marquee-item">Enscape</div>
+                    <div class="marquee-item">Revit</div>
+                    <div class="marquee-item">住宅设计</div>
+                    <div class="marquee-item">商业空间</div>
+                    <div class="marquee-item">软装设计</div>
+                    <div class="marquee-item">全案设计</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>准备开始您的设计项目？</h2>
+                <p>让我们一起合作，打造您梦想中的空间</p>
+                <a href="contact.html" class="cta-button">联系我</a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- QR Code Modal -->
+    <div class="qr-modal" id="qrModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title"></h3>
+                <button class="close-btn" onclick="closeQRCode()">×</button>
+            </div>
+            <div class="modal-body">
+                <img id="qrCodeImage" src="" alt="QR Code">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>联系我</h2>
+            <p class="email">13648096016@163.com</p>
+            <div class="social-links">
+                <a href="#" onclick="showQRCode('微信')">微信</a>
+                <a href="#" onclick="showQRCode('小红书')">小红书</a>
+                <a href="#">抖音</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 显示二维码
+        function showQRCode(platform) {
+            const modal = document.getElementById('qrModal');
+            const modalTitle = document.querySelector('.modal-title');
+            const qrCodeImage = document.getElementById('qrCodeImage');
+            
+            if (platform === '微信') {
+                modalTitle.textContent = '微信二维码';
+                qrCodeImage.src = '自我介绍/微信.jpg';
+            } else if (platform === '小红书') {
+                modalTitle.textContent = '小红书二维码';
+                qrCodeImage.src = '自我介绍/小红书.JPG';
+            }
+            
+            modal.style.display = 'flex';
+        }
+        
+        // 关闭二维码
+        function closeQRCode() {
+            document.getElementById('qrModal').style.display = 'none';
+        }
+        
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('qrModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

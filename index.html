@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mia 设计师 | 专业设计服务</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MIA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">作品案例</a></li>
+                <li><a href="contact.html">联系咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-avatar" onclick="openAvatarModal()">
+                    <img src="自我介绍/头像/IMG_7550.JPG" alt="Mia 设计师">
+                    <div class="avatar-overlay">
+                        <span>点击查看大图</span>
+                    </div>
+                </div>
+
+                <!-- Avatar Modal -->
+                <div id="avatarModal" class="modal">
+                    <div class="modal-content">
+                        <span class="close" onclick="closeAvatarModal()">&times;</span>
+                        <img src="自我介绍/头像/IMG_7550.JPG" alt="Mia 设计师">
+                    </div>
+                </div>
+                <h1 class="hero-title">Mia</h1>
+                <p class="hero-subtitle">资深室内设计师</p>
+                <a href="contact.html" class="cta-button">立即咨询</a>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services">
+            <h2 class="section-title">服务类型</h2>
+            <div class="services-grid">
+                <div class="service-card" onclick="window.location.href='contact.html'">
+                    <h3>住宅全案设计</h3>
+                    <p>为您打造温馨舒适的家，根据您的生活习惯和喜好定制个性化设计方案，从设计到施工全程跟踪服务。</p>
+                </div>
+                <div class="service-card" onclick="window.location.href='contact.html'">
+                    <h3>商业空间全案设计</h3>
+                    <p>为企业打造专业、高效的办公环境，提升品牌形象和员工工作效率，从设计到施工全程跟踪服务。</p>
+                </div>
+                <div class="service-card" onclick="window.location.href='contact.html'">
+                    <h3>软装设计</h3>
+                    <p>通过精心挑选的家具、灯具、配饰等元素，为空间增添层次感和个性化魅力，打造独特的空间氛围。</p>
+                </div>
+            </div>
+        </section>
+        
+        <script>
+            // 为服务卡片添加点击事件
+            const serviceCards = document.querySelectorAll('.service-card');
+            serviceCards.forEach(card => {
+                card.style.cursor = 'pointer';
+                card.addEventListener('click', function() {
+                    window.location.href = 'contact.html';
+                });
+            });
+        </script>
+
+        <!-- Featured Work Section -->
+        <section class="featured-work">
+            <h2 class="section-title">精选作品</h2>
+            <a href="portfolio.html" class="view-all">查看全部作品</a>
+            <div class="work-grid">
+                <div class="work-item">
+                    <img src="实景作品案例/中古老钱/image_15590_1770210355117.png" alt="中古老钱风格设计">
+                    <h3>中古老钱风格</h3>
+                </div>
+                <div class="work-item">
+                    <img src="实景作品案例/现代/7.jpg" alt="意式轻奢风格设计">
+                    <h3>意式轻奢风格</h3>
+                </div>
+                <div class="work-item">
+                    <img src="实景作品案例/包豪斯/1.png" alt="包豪斯风格设计">
+                    <h3>包豪斯风格</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>准备开始您的设计项目？</h2>
+                <p>让我们一起合作，打造您梦想中的空间</p>
+                <a href="contact.html" class="cta-button">联系我</a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- QR Code Modal -->
+    <div class="qr-modal" id="qrModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title"></h3>
+                <button class="close-btn" onclick="closeQRCode()">×</button>
+            </div>
+            <div class="modal-body">
+                <img id="qrCodeImage" src="" alt="QR Code">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>联系我</h2>
+            <p class="email">13648096016@163.com</p>
+            <div class="social-links">
+                <a href="#" onclick="showQRCode('微信')">微信</a>
+                <a href="#" onclick="showQRCode('小红书')">小红书</a>
+                <a href="#">抖音</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 显示二维码
+        function showQRCode(platform) {
+            const modal = document.getElementById('qrModal');
+            const modalTitle = document.querySelector('.modal-title');
+            const qrCodeImage = document.getElementById('qrCodeImage');
+            
+            if (platform === '微信') {
+                modalTitle.textContent = '微信二维码';
+                qrCodeImage.src = '自我介绍/微信.jpg';
+            } else if (platform === '小红书') {
+                modalTitle.textContent = '小红书二维码';
+                qrCodeImage.src = '自我介绍/小红书.JPG';
+            }
+            
+            modal.style.display = 'flex';
+        }
+        
+        // 关闭二维码
+        function closeQRCode() {
+            document.getElementById('qrModal').style.display = 'none';
+        }
+        
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('qrModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+</html>

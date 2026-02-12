@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系咨询 | Mia 设计师</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">MIA</a>
+            <ul class="nav-links">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="about.html">关于我</a></li>
+                <li><a href="portfolio.html">作品案例</a></li>
+                <li><a href="contact.html">联系咨询</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">联系咨询</h1>
+                <p class="hero-subtitle">让我们一起开始您的设计之旅</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact">
+            <h2 class="section-title">咨询表单</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">姓名 *</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱 *</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">电话</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="service">服务类型 *</label>
+                    <select id="service" name="service" required>
+                        <option value="">请选择服务类型</option>
+                        <option value="residential">住宅设计</option>
+                        <option value="commercial">商业空间</option>
+                        <option value="soft">软装设计</option>
+                        <option value="full">全案设计</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="budget">预算范围</label>
+                    <select id="budget" name="budget">
+                        <option value="">请选择预算范围</option>
+                        <option value="low">10万以下</option>
+                        <option value="medium">10-30万</option>
+                        <option value="high">30-50万</option>
+                        <option value="premium">50万以上</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="timeline">项目周期</label>
+                    <select id="timeline" name="timeline">
+                        <option value="">请选择项目周期</option>
+                        <option value="short">1个月内</option>
+                        <option value="medium">1-3个月</option>
+                        <option value="long">3个月以上</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">项目描述</label>
+                    <textarea id="message" name="message" placeholder="请详细描述您的项目需求和期望..."></textarea>
+                </div>
+                <button type="submit" class="submit-button">提交咨询</button>
+            </form>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="cta-content">
+                <h2>期待与您合作</h2>
+                <p>我会在24小时内回复您的咨询</p>
+                <a href="portfolio.html" class="cta-button">查看作品</a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- QR Code Modal -->
+    <div class="qr-modal" id="qrModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title"></h3>
+                <button class="close-btn" onclick="closeQRCode()">×</button>
+            </div>
+            <div class="modal-body">
+                <img id="qrCodeImage" src="" alt="QR Code">
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="contact-info">
+            <h2>联系我</h2>
+            <p class="email">13648096016@163.com</p>
+            <div class="social-links">
+                <a href="#" onclick="showQRCode('微信')">微信</a>
+                <a href="#" onclick="showQRCode('小红书')">小红书</a>
+                <a href="#">抖音</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 显示二维码
+        function showQRCode(platform) {
+            const modal = document.getElementById('qrModal');
+            const modalTitle = document.querySelector('.modal-title');
+            const qrCodeImage = document.getElementById('qrCodeImage');
+            
+            if (platform === '微信') {
+                modalTitle.textContent = '微信二维码';
+                qrCodeImage.src = '自我介绍/微信.jpg';
+            } else if (platform === '小红书') {
+                modalTitle.textContent = '小红书二维码';
+                qrCodeImage.src = '自我介绍/小红书.JPG';
+            }
+            
+            modal.style.display = 'flex';
+        }
+        
+        // 关闭二维码
+        function closeQRCode() {
+            document.getElementById('qrModal').style.display = 'none';
+        }
+        
+        // 点击模态框外部关闭
+        window.onclick = function(event) {
+            const modal = document.getElementById('qrModal');
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+        
+        // 表单提交处理
+        document.addEventListener('DOMContentLoaded', function() {
+            const contactForm = document.querySelector('.contact-form');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault(); // 阻止表单默认提交行为
+                    
+                    // 收集表单数据
+                    const formData = new FormData(contactForm);
+                    const formObject = {};
+                    formData.forEach((value, key) => {
+                        formObject[key] = value;
+                    });
+                    
+                    // 添加提交时间
+                    formObject.time = new Date().toLocaleString('zh-CN');
+                    formObject.id = Date.now(); // 生成唯一ID
+                    
+                    // 本地存储表单数据
+                    const storedForms = JSON.parse(localStorage.getItem('consultationForms') || '[]');
+                    storedForms.unshift(formObject); // 将新表单添加到开头
+                    localStorage.setItem('consultationForms', JSON.stringify(storedForms));
+                    
+                    // 显示详细的成功提示
+                    showSuccessMessage(formObject);
+                    
+                    // 重置表单
+                    contactForm.reset();
+                    
+                    // 控制台输出详细的表单数据
+                    console.log('============================');
+                    console.log('新的咨询表单提交');
+                    console.log('============================');
+                    console.log('ID:', formObject.id);
+                    console.log('姓名:', formObject.name);
+                    console.log('邮箱:', formObject.email);
+                    console.log('电话:', formObject.phone || '未提供');
+                    console.log('服务类型:', formObject.service);
+                    console.log('预算范围:', formObject.budget || '未提供');
+                    console.log('项目周期:', formObject.timeline || '未提供');
+                    console.log('项目描述:', formObject.message || '未提供');
+                    console.log('提交时间:', formObject.time);
+                    console.log('============================');
+                    
+                    // 显示开发者通知
+                    console.log('\n\n【开发者通知】');
+                    console.log('用户已提交新的咨询表单，请及时查看！');
+                    console.log('表单已存储到本地存储，可通过 localStorage.getItem("consultationForms") 查看所有表单');
+                    
+                    // 实际项目中，这里可以添加AJAX请求，将表单数据发送到服务器
+                    // 服务器可以通过邮件、短信等方式通知您
+                });
+            }
+        });
+        
+        // 显示成功提示
+        function showSuccessMessage(formData) {
+            // 创建成功提示元素
+            const successModal = document.createElement('div');
+            successModal.className = 'success-modal';
+            
+            // 构建详细的成功提示内容
+            const successContent = `
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h3 class="modal-title">提交成功</h3>
+                        <button class="close-btn" onclick="closeSuccessMessage()">×</button>
+                    </div>
+                    <div class="modal-body">
+                        <p>感谢您的咨询，我会在24小时内与您联系！</p>
+                        <div class="form-summary">
+                            <h4>咨询详情</h4>
+                            <p><strong>姓名：</strong>${formData.name}</p>
+                            <p><strong>邮箱：</strong>${formData.email}</p>
+                            <p><strong>电话：</strong>${formData.phone || '未提供'}</p>
+                            <p><strong>服务类型：</strong>${formData.service}</p>
+                            <p><strong>提交时间：</strong>${formData.time}</p>
+                        </div>
+                    </div>
+                </div>
+            `;
+            
+            successModal.innerHTML = successContent;
+            
+            // 添加到页面
+            document.body.appendChild(successModal);
+            
+            // 显示动画
+            setTimeout(() => {
+                successModal.style.opacity = '1';
+                successModal.style.visibility = 'visible';
+            }, 100);
+        }
+        
+        // 关闭成功提示
+        function closeSuccessMessage() {
+            const successModal = document.querySelector('.success-modal');
+            if (successModal) {
+                successModal.style.opacity = '0';
+                successModal.style.visibility = 'hidden';
+                setTimeout(() => {
+                    successModal.remove();
+                }, 300);
+            }
+        }
+    </script>
+    
+    <style>
+        /* 成功提示模态框样式 */
+        .success-modal {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(5, 5, 5, 0.95);
+            z-index: 10000;
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        
+        .success-modal .modal-content {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 20px 60px rgba(204, 255, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .success-modal .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .success-modal .modal-title {
+            font-size: 1.5rem;
+            color: #CCFF00;
+            margin: 0;
+        }
+        
+        .success-modal .modal-body {
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        .success-modal .modal-body p {
+            font-size: 1.1rem;
+            color: #F0F0F0;
+            margin: 0;
+        }
+        
+        .success-modal .form-summary {
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: left;
+        }
+        
+        .success-modal .form-summary h4 {
+            font-size: 1.2rem;
+            color: #CCFF00;
+            margin: 0 0 1rem 0;
+        }
+        
+        .success-modal .form-summary p {
+            font-size: 1rem;
+            color: #F0F0F0;
+            margin: 0.5rem 0;
+            line-height: 1.4;
+        }
+        
+        .success-modal .form-summary strong {
+            color: #CCFF00;
+        }
+    </style>
+    
+    <script src="script.js"></script>
+</body>
+</html>
