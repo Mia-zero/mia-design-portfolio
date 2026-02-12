@@ -66,6 +66,12 @@ function openAvatarModal() {
         modal.style.display = 'block';
         // 禁止背景滚动
         document.body.style.overflow = 'hidden';
+        
+        // 延迟2秒后跳转到关于我的页面
+        setTimeout(() => {
+            closeAvatarModal();
+            window.location.href = 'about.html';
+        }, 2000);
     }
 }
 
